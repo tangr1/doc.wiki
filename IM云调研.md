@@ -1,13 +1,13 @@
-1. [概述](#overview)
-1. [聊天功能](#chat)
-1. [接入](#integrate)
-1. [部署](#deploy)
-1. [价格](#price)
-1. [安全](#security)
-1. [数据统计](#data)
-1. [总结](#summary)
-1. [个人选型意见](#advice)
-1. [附录一 用户接入细节](#user)
+[概述](#overview)
+[聊天功能](#chat)
+[接入](#integrate)
+[部署](#deploy)
+[价格](#price)
+[安全](#security)
+[数据统计](#data)
+[总结](#summary)
+[个人选型意见](#advice)
+[附录一 用户接入细节](#user)
 
 ### <span id="overview">概述</span>
 
