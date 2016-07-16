@@ -366,4 +366,8 @@ PARTITION BY RANGE( YEAR(joined) ) (
 
 ### NoSQL
 
-在MySQL上做Sharding是一种戴着镣铐的跳舞，事实上很多大表本身对MySQL这种RDBMS的需求并不大，并不要求ACID，可以考虑将这些表迁移到NoSQL，彻底解决水平扩展问题
+在MySQL上做Sharding是一种戴着镣铐的跳舞，事实上很多大表本身对MySQL这种RDBMS的需求并不大，并不要求ACID，可以考虑将这些表迁移到NoSQL，彻底解决水平扩展问题，例如：
+
+* 日志类、监控类、统计类数据
+* 非结构化或弱结构化数据
+* 对事务要求不强，且无太多关联操作的数据
